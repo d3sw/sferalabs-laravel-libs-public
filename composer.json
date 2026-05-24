@@ -1,5 +1,5 @@
 {
-    "name": "d3sw/sferalabs-laravel-libs",
+    "name": "d3sw/sferalabs-laravel-libs-public",
     "description": "Common Laravel Sfera library",
     "require": {
         "php": "^7.4|^8.0",
