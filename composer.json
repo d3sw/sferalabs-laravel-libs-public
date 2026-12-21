@@ -4,7 +4,7 @@
     "require": {
         "php": "^7.4|^8.0",
         "ext-json": "*",
-        "laravel/framework": "^8.0|^9.0|^10.0",
+        "laravel/framework": "^8.0|^9.0|^10.0|^11.0|^12.0",
         "spatie/data-transfer-object": "^2.6"
     },
     "minimum-stability": "dev",
@@ -23,7 +23,7 @@
         }
     },
     "require-dev": {
-        "phpunit/phpunit": "^9.5",
-        "orchestra/testbench": "^6.14|^7.0"
+        "phpunit/phpunit": "^9.5|^10.5|^11.0",
+        "orchestra/testbench": "^6.14|^7.0|^8.0|^9.0|^10.0"
     }
 }
