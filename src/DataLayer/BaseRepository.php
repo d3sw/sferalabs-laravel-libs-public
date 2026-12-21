@@ -233,7 +233,7 @@ class BaseRepository
      * @return $this
      * @throws ValidationException
      */
-    protected function validate(array $data, int $id = null)
+    protected function validate(array $data, ?int $id = null)
     {
         $rules = $this->getRules($id);
 
@@ -252,7 +252,7 @@ class BaseRepository
      * @param int|null $id
      * @return array
      */
-    protected function getRules(int $id = null) : array
+    protected function getRules(?int $id = null) : array
     {
         return $this->callEntity('getRules', [$id]);
     }

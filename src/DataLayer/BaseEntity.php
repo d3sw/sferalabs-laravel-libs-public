@@ -93,7 +93,7 @@ abstract class BaseEntity extends DataTransferObject
      * @param int|null $id
      * @return array
      */
-    abstract public static function getRules(int $id = null): array;
+    abstract public static function getRules(?int $id = null): array;
 
     /**
      * @return string|null

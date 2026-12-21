@@ -25,7 +25,7 @@ class ApiResponse
      * @param string $nextUrl
      * @return JsonResponse
      */
-    public static function lsaaResponse($data = null, bool $success = true, string $nextUrl = null) : JsonResponse
+    public static function lsaaResponse($data = null, bool $success = true, ?string $nextUrl = null) : JsonResponse
     {
         $headers = [];
 
@@ -46,10 +46,10 @@ class ApiResponse
      */
     public static function errorResponse(
         int $statusCode = 500,
-        array $errors = null,
+        ?array $errors = null,
         string $message = '',
-        string $exceptionClass = null,
-        array $trace = null
+        ?string $exceptionClass = null,
+        ?array $trace = null
     ) : JsonResponse
     {
         $result = ['success' => false, 'errors' => $errors, 'message' => $message];

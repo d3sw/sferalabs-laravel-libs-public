@@ -38,7 +38,7 @@ class PostEntity extends BaseEntity
      * @param int|null $id
      * @return array
      */
-    public static function getRules(int $id = null): array
+    public static function getRules(?int $id = null): array
     {
         return [
             'user_id' => ['nullable', 'integer', 'exists:' . UserEntity::getTable() . ',id'],

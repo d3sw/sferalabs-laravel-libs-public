@@ -306,7 +306,7 @@ class BaseSearch
      * @param int $count
      * @return $this|BaseSearch
      */
-    public function whereHas($relation, \Closure $callback = null, $operator = '>=', $count = 1): BaseSearch
+    public function whereHas($relation, ?\Closure $callback = null, $operator = '>=', $count = 1): BaseSearch
     {
         $this->eloquentBuilder->whereHas($relation, $callback, $operator, $count);
 
@@ -318,7 +318,7 @@ class BaseSearch
      * @param \Closure|null $callback
      * @return $this
      */
-    public function whereDoesntHave($relation, \Closure $callback = null)
+    public function whereDoesntHave($relation, ?\Closure $callback = null)
     {
         $this->eloquentBuilder->whereDoesntHave($relation, $callback);
 
@@ -339,7 +339,7 @@ class BaseSearch
         $operator = '>=',
         $count = 1,
         $boolean = 'and',
-        \Closure $callback = null
+        ?\Closure $callback = null
     ): BaseSearch {
         $this->eloquentBuilder->has($relation, $operator, $count, $boolean, $callback);
 
