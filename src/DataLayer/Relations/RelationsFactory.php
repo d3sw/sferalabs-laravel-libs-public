@@ -14,7 +14,7 @@ class RelationsFactory
      * @return BelongsToManyRelation
      */
     public static function belongsToMany(string $entity, string $table, string $foreignPivotKey, string $relatedPivotKey,
-                         string $parentKey = null, string $relatedKey = null) : BelongsToManyRelation
+                         ?string $parentKey = null, ?string $relatedKey = null) : BelongsToManyRelation
     {
         return new BelongsToManyRelation($entity, $table, $foreignPivotKey, $relatedPivotKey, $parentKey, $relatedKey);
     }
@@ -25,7 +25,7 @@ class RelationsFactory
      * @param string|null $ownerKey
      * @return BelongsToRelation
      */
-    public static function belongsTo(string $entity, string $foreignKey, string $ownerKey = null) : BelongsToRelation
+    public static function belongsTo(string $entity, string $foreignKey, ?string $ownerKey = null) : BelongsToRelation
     {
         return new BelongsToRelation($entity, $foreignKey, $ownerKey);
     }
@@ -36,7 +36,7 @@ class RelationsFactory
      * @param string|null $localKey
      * @return HasManyRelation
      */
-    public static function hasMany(string $entity, string $foreignKey, string $localKey = null) : HasManyRelation
+    public static function hasMany(string $entity, string $foreignKey, ?string $localKey = null) : HasManyRelation
     {
         return new HasManyRelation($entity, $foreignKey, $localKey);
     }
@@ -63,10 +63,10 @@ class RelationsFactory
     public static function HasManyThrough(
         string $related,
         string $through,
-        string $firstKey = null,
-        string $secondKey = null,
-        string $localKey = null,
-        string $secondLocalKey = null
+        ?string $firstKey = null,
+        ?string $secondKey = null,
+        ?string $localKey = null,
+        ?string $secondLocalKey = null
     ): HasManyThroughRelation {
         return new HasManyThroughRelation($related, $through, $firstKey, $secondKey, $localKey, $secondLocalKey);
     }

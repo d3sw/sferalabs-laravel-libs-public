@@ -31,7 +31,7 @@ class UserEntity extends BaseEntity
         ];
     }
 
-    public static function getRules(int $id = null): array
+    public static function getRules(?int $id = null): array
     {
         return [];
     }

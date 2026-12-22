@@ -14,7 +14,7 @@ class BelongsToRelation extends BaseRelation
      * @param string $foreignKey
      * @param string|null $ownerKey
      */
-    function __construct(string $entity, string $foreignKey, string $ownerKey = null)
+    function __construct(string $entity, string $foreignKey, ?string $ownerKey = null)
     {
         $this->entity = $entity;
         $this->foreignKey = $foreignKey;

@@ -23,10 +23,10 @@ class HasManyThroughRelation extends BaseRelation
     function __construct(
         string $related,
         string $through,
-        string $firstKey = null,
-        string $secondKey = null,
-        string $localKey = null,
-        string $secondLocalKey = null
+        ?string $firstKey = null,
+        ?string $secondKey = null,
+        ?string $localKey = null,
+        ?string $secondLocalKey = null
     ) {
         $this->related = $related;
         $this->through = $through;

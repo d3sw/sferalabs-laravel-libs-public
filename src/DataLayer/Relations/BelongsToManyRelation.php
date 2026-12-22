@@ -21,7 +21,7 @@ class BelongsToManyRelation extends BaseRelation
      * @param string|null $relatedKey
      */
     function __construct(string $entity, string $table, string $foreignPivotKey, string $relatedPivotKey,
-                         string $parentKey = null, string $relatedKey = null)
+                         ?string $parentKey = null, ?string $relatedKey = null)
     {
         $this->entity = $entity;
         $this->table = $table;

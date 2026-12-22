@@ -14,7 +14,7 @@ class HasManyRelation extends BaseRelation
      * @param string $foreignKey
      * @param string|null $localKey
      */
-    function __construct(string $entity, string $foreignKey, string $localKey = null)
+    function __construct(string $entity, string $foreignKey, ?string $localKey = null)
     {
         $this->entity = $entity;
         $this->foreignKey = $foreignKey;
