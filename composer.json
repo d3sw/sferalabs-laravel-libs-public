@@ -2,9 +2,9 @@
     "name": "d3sw/sferalabs-laravel-libs-public",
     "description": "Common Laravel Sfera library",
     "require": {
-        "php": "^7.4|^8.0",
+        "php": "^8.2",
         "ext-json": "*",
-        "laravel/framework": "^8.0|^9.0|^10.0|^11.0|^12.0",
+        "laravel/framework": "^12.74",
         "spatie/data-transfer-object": "^2.6"
     },
     "minimum-stability": "dev",
